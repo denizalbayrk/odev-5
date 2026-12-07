@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mimarlık öğrencisi Deniz Albayrak'ın ilgi alanları ve Kodlama Okuryazarlığı çalışmaları.">
+  <title>Deniz Albayrak | Kişisel Tanıtım</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#icerik">Ana içeriğe geç</a>
+  <header class="site-header" id="baslangic">
+    <div class="container header-inner">
+      <a class="site-name" href="#baslangic">Deniz Albayrak</a>
+      <nav aria-label="Sayfa menüsü">
+        <ul class="nav-list">
+          <li><a href="#hakkimda">Hakkımda</a></li>
+          <li><a href="#calismalar">Çalışmalar</a></li>
+          <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="icerik" tabindex="-1">
+    <section class="intro" id="hakkimda" aria-labelledby="tanitim-basligi">
+      <div>
+        <p class="study">MİMARLIK ÖĞRENCİSİ</p>
+        <h1 id="tanitim-basligi">Deniz Albayrak</h1>
+        <p class="lead">Bahçeşehir Üniversitesi’nde mimarlık okuyorum. Pafta kontrolü ve yapı maliyeti hesabı gibi mesleki işleri kodla nasıl kolaylaştırabileceğimi araştırıyorum.</p>
+        <h2 class="interests-title">İlgi alanlarım</h2>
+        <ul class="interests">
+          <li>Çizim</li>
+          <li>Sanat</li>
+          <li>Müzik</li>
+          <li>Problem çözme</li>
+        </ul>
+        <a class="button" href="#calismalar">Çalışmalarıma bak <span aria-hidden="true">↓</span></a>
+      </div>
+      <img class="intro-photo" src="mimarlik-masasi.jpg" width="1200" height="800"
+           alt="Açık mavi masada bir mimari kat planı, cetvel, çizim kalemi ve karton maket">
+    </section>
+
+    <section class="work" id="calismalar" aria-labelledby="calismalar-basligi">
+      <div class="work-heading">
+        <h2 id="calismalar-basligi">Ders çalışmaları</h2>
+        <a href="https://denizalbayrk.github.io/portfolyo/projeler.html">Tüm projelerim <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>Pafta kontrolü akış şeması</h3>
+          <p>Mimarlık ofisinde teslim öncesi yapılan ölçek, antet, revizyon ve dosya biçimi kontrollerini sözde kod ve akış şemasıyla modelledim.</p>
+        </article>
+        <article class="card">
+          <h3>Yapı maliyeti hesaplayıcısı</h3>
+          <p>Kat alanı, kat sayısı ve metrekare maliyetinden toplam yapı maliyetini hesaplayan bir Python aracı hazırladım. Araç, alan bazlı indirim ve isteğe bağlı KDV hesaplıyor.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="iletisim" aria-labelledby="iletisim-basligi">
+      <div>
+        <h2 id="iletisim-basligi">İletişim</h2>
+        <p id="form-aciklama">Bu örnek form, zorunlu alanları ve e-posta biçimini tarayıcıda doğrular.</p>
+      </div>
+      <form action="#iletisim" method="get" aria-describedby="form-aciklama">
+        <div class="form-row">
+          <div class="field">
+            <label for="ad">Adınız</label>
+            <input id="ad" type="text" autocomplete="given-name" required>
+          </div>
+          <div class="field">
+            <label for="eposta">E-posta</label>
+            <input id="eposta" type="email" autocomplete="email" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="mesaj">Mesajınız</label>
+          <textarea id="mesaj" rows="2" required></textarea>
+        </div>
+        <button class="button" type="submit">Alanları doğrula</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>GEP1316 · HTML ve CSS</span>
+      <a href="#baslangic">Yukarı dön <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
